@@ -19,4 +19,4 @@ Github es un portal creado para alojar el código de las aplicaciones de cualqui
 ### Figma
 Figma es una aplicación para diseñar interfaces que se ejecuta en el navegador. Figma brinda todas las herramientas necesarias para la fase de diseño de un proyecto, incluidas las herramientas vectoriales capaces de ilustrar completamente, así como aquellas para la creación de prototipos y la generación de código para el traspaso (hand-off). Figma fue usado para realizar prototipos de los diseños de las interfaces de la pagina web.
 ### Discord
-Discord es un servicio de mensajería instantánea freeware de chat de voz VolP, video y chat por texto. Funciona a través de servidores y está separado en canales de texto o de voz. Discord fue el principal medio de comunicacion utilizado por el equipo de desarrollo.
+Discord es un servicio de mensajería instantánea freeware de chat de voz VolP, video y chat por texto. Funciona a través de servidores y está separado en canales de texto o de voz. Discord fue el principal medio de comunicacion utilizado para la reuniones realizadas por el equipo de desarrollo.
