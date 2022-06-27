@@ -1,6 +1,5 @@
 ## **Acerca de "Impulso Innovacion"**
 Impulso Innovacion es una plataforma que se creo que con el objetivo de dar oportunidad a emprendedores de todo el mundo de dar a conocer sus proyectos, ya sea para atraer a patrocinadores o simplemente enseñar sus creaciones a los demas.
-![](https://hackfest-buzzer-beaters.vercel.app/_next/image?url=%2Flogo.png&w=640&q=75)
 ## **Herramientas usadas**
 El desarrollo de la pagina se realizo haciendo uso de las siguientes herramientas:
 
