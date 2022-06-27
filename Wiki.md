@@ -15,4 +15,6 @@ JavaScript es un lenguaje de programación o de secuencias de comandos que permi
 ### Firebase
 Firebase es una plataforma en la nube para el desarrollo de aplicaciones web y móvil. Sus herramientas son variadas y de fácil uso, considerando que su agrupación simplifica las tareas de gestión a una misma plataforma. Las finalidades de las mismas se pueden dividir en cuatro grupos: desarrollo, crecimiento, monetización y análisis. Ademas de ser empleada como base de datos, tambien se utilizo para implementar funciones como la autenticacion de un usuario en el inicio de sesion, inicio de sesion con google, registro de cuentas, operaciones CRUD, entre otras.
 ### GitHub
-Figma
+Github es un portal creado para alojar el código de las aplicaciones de cualquier desarrollador. Github facilito el desarrollo de la pagina web gracias a su sistema de control de versiones.
+### Figma
+Figma es una aplicación para diseñar interfaces que se ejecuta en el navegador. Figma brinda todas las herramientas necesarias para la fase de diseño de un proyecto, incluidas las herramientas vectoriales capaces de ilustrar completamente, así como aquellas para la creación de prototipos y la generación de código para el traspaso (hand-off). Figma fue usado para realizar prototipos de los diseños de las interfaces de la pagina web.
