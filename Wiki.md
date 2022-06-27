@@ -11,6 +11,8 @@ Tailwind CSS es un framework CSS que permite un desarrollo ágil, basado en clas
 ### NextJS
 Next.js es un marco de trabajo que permite crear aplicaciones de página única y aplicaciones web de alto rendimiento a través de la renderización del lado del servidor. Además ofrece generaciones de sitios estáticos, renderizado previo, excelente funcionalidad y otras características. Se utilizo NextJS para crear la base o carpeta inicial del proyecto.
 ### JavaScript
+JavaScript es un lenguaje de programación o de secuencias de comandos que permite implementar funciones complejas en una páginas web. JavaScript fue el lenguaje principal del cual se hizo uso para realizar varias funciones de la pagina web junto con NextJS.
 ### Firebase
+Firebase es una plataforma en la nube para el desarrollo de aplicaciones web y móvil. Sus herramientas son variadas y de fácil uso, considerando que su agrupación simplifica las tareas de gestión a una misma plataforma. Las finalidades de las mismas se pueden dividir en cuatro grupos: desarrollo, crecimiento, monetización y análisis. Ademas de ser empleada como base de datos, tambien se utilizo para implementar funciones como la autenticacion de un usuario en el inicio de sesion, inicio de sesion con google, registro de cuentas, operaciones CRUD, entre otras.
 ### GitHub
 Figma
